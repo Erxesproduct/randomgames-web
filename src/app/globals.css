@@ -25,13 +25,13 @@ html {
 body {
   background-color: var(--bg-obsidian);
   color: var(--ink-white);
-  font-family: var(--font-onest), system-ui, -apple-system, sans-serif;
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
 }
 
 .font-display {
-  font-family: var(--font-unbounded), var(--font-onest), sans-serif;
+  font-family: var(--font-display), var(--font-sans), sans-serif;
 }
 
 /* Tactile tabletop card hover */

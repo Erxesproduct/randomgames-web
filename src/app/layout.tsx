@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Onest, Unbounded } from "next/font/google";
+import { Manrope, Montserrat } from "next/font/google";
 import "./globals.css";
 import { StoreProvider } from "@/lib/store-context";
 import { Header } from "@/components/Header";
@@ -9,17 +9,17 @@ import { QuickViewModal } from "@/components/QuickViewModal";
 import { ToastBanner } from "@/components/ToastBanner";
 import { MobileBottomNav } from "@/components/MobileBottomNav";
 
-const unbounded = Unbounded({
-  subsets: ["latin", "cyrillic"],
-  weight: ["500", "600", "700", "800"],
-  variable: "--font-unbounded",
+const montserrat = Montserrat({
+  subsets: ["latin", "cyrillic", "cyrillic-ext"],
+  weight: ["600", "700", "800"],
+  variable: "--font-display",
   display: "swap",
 });
 
-const onest = Onest({
-  subsets: ["latin", "cyrillic"],
-  weight: ["300", "400", "500", "600", "700"],
-  variable: "--font-onest",
+const manrope = Manrope({
+  subsets: ["latin", "cyrillic", "cyrillic-ext"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-sans",
   display: "swap",
 });
 
@@ -47,7 +47,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="mn" className={`${unbounded.variable} ${onest.variable}`}>
+    <html lang="mn" className={`${montserrat.variable} ${manrope.variable}`}>
       <body className="min-h-screen bg-[#110822] text-[#F8F5FF] antialiased selection:bg-[#FF8800]/30 selection:text-white">
         <StoreProvider>
           <Header />
