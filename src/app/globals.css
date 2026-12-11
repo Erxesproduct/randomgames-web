@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+:root {
+  /* Random Games Official Identity: Midnight Violet (#210D41) + Electric Dice Orange (#FF8800) */
+  --bg-obsidian: #110822;
+  --bg-lounge: #1B0D36;
+  --bg-card: #241247;
+  --bg-card-elevated: #2E1859;
+  --accent-orange: #FF8800;
+  --accent-orange-hot: #FF6B00;
+  --accent-birch: #E6C79C;
+  --accent-emerald: #28A76B;
+  --accent-coral: #F45D48;
+  --ink-white: #F8F5FF;
+  --ink-muted: #B6A9CE;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-obsidian);
+  color: var(--ink-white);
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--bg-obsidian);
+  color: var(--ink-white);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display), var(--font-sans), sans-serif;
+}
+
+/* Tactile tabletop card hover */
+.game-card {
+  position: relative;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.game-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 136, 0, 0.55);
+  box-shadow: 0 22px 46px -18px rgba(0, 0, 0, 0.65),
+    0 0 0 1px rgba(255, 136, 0, 0.18);
+}
+
+/* Subtle dice-pip dot grid */
+.dice-grid-bg {
+  background-image: radial-gradient(rgba(255, 136, 0, 0.14) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media print {
+  header,
+  footer,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+}
